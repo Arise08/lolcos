@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Content Editor</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="editor-container">
+        <header class="toolbar">
+            <div class="toolbar-section">
+                <button class="tool-btn" id="addTextBtn" title="Add Text">
+                    <span class="icon">T</span>
+                    <span>Text</span>
+                </button>
+                <button class="tool-btn" id="addImageBtn" title="Add Image">
+                    <span class="icon">🖼️</span>
+                    <span>Image</span>
+                </button>
+                <button class="tool-btn" id="addShapeBtn" title="Add Shape">
+                    <span class="icon">⬜</span>
+                    <span>Shape</span>
+                </button>
+            </div>
+            <div class="toolbar-section">
+                <button class="tool-btn" id="deleteBtn" title="Delete Selected">
+                    <span class="icon">🗑️</span>
+                    <span>Delete</span>
+                </button>
+                <button class="tool-btn" id="clearBtn" title="Clear All">
+                    <span class="icon">🧹</span>
+                    <span>Clear</span>
+                </button>
+            </div>
+            <div class="toolbar-section">
+                <button class="tool-btn" id="saveBtn" title="Save">
+                    <span class="icon">💾</span>
+                    <span>Save</span>
+                </button>
+                <button class="tool-btn" id="loadBtn" title="Load">
+                    <span class="icon">📂</span>
+                    <span>Load</span>
+                </button>
+            </div>
+        </header>
+
+        <div class="canvas-container">
+            <div class="canvas" id="canvas">
+                <!-- Content elements will be added here -->
+            </div>
+        </div>
+
+        <div class="properties-panel" id="propertiesPanel">
+            <h3>Properties</h3>
+            <div id="propertiesContent">
+                <p>Select an element to edit properties</p>
+            </div>
+        </div>
+    </div>
+
+    <input type="file" id="imageInput" accept="image/*" style="display: none;">
+    <input type="file" id="loadInput" accept=".json" style="display: none;">
+
+    <script src="static/script.js"></script>
+</body>
+</html>
